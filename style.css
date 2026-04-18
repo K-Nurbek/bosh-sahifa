@@ -1,0 +1,54 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+.sayt-text{
+text-align: center;
+font-size: xx-large;
+}
+div{
+display: grid;
+
+}
+.dos{
+     display: flex;
+justify-content: space-around;
+flex-direction: row;
+
+}
+
+.link{
+align-self: center;
+margin-bottom: 2px;
+}
+.same{
+width: 32%;
+margin: 15px;
+height: 4%;
+text-align: center;
+align-items: center;
+}
+button {
+     padding: 15px 40px;
+     font-size: 18px;
+     color: white;
+     background: linear-gradient(45deg, #6a00ff, #00ccff);
+     border: none;
+     border-radius: 10px;
+     cursor: pointer;
+     box-shadow: 0 0 10px #6a00ff, 0 0 20px #00ccff;
+     transition: 0.3s;
+}
+
+/* Hover effekti */
+button:hover {
+     box-shadow: 0 0 20px #6a00ff, 0 0 40px #00ccff;
+     transform: scale(1.05);
+}
+
+/* Bosilganda */
+button:active {
+     transform: scale(0.95);
+}

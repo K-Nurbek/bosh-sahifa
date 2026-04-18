@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+     <link rel="stylesheet" href="style.css">
+     <style>
+    
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0; /* top, left, right, bottom = 0 */
+    background: linear-gradient(
+        60deg,
+        #6a00ff,
+        #00ccff,
+        #4b00ff,
+        #0099ff
+    );
+    background-size: 400%;
+    animation: neonMove 12s ease infinite;
+    filter: blur(120px);
+    z-index: -1;
+}
+
+/* MUHIM: birinchi element marginini olib tashla */
+body > *:first-child {
+    margin-top: 0;
+}
+
+@keyframes neonMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+/* Matn */
+h1 {
+    color: white;
+    text-align: center;
+    margin-top: 40vh;
+    font-size: 40px;
+    text-shadow: 0 0 20px #8a2eff, 0 0 40px #00ccff;
+}
+     </style>
+</head>
+<body>
+     <div id="1">
+<h1> xush kelibsiz</h1>
+<p class="sayt-text">bu mening saytim hozir siz bu yerda ikkita test kor'yapsiz siz testni boshlashni bosib test sahifasiga otishingiiz mumkin kelajakda testlar kopayadi mening telegram kanalimga telgramga o'tish tugmasini bosib otishingiz mumkin </p>
+<div class="dos">
+<button class="same"><a class="link" href="https://english-grammar-sayt.netlify.app/"> english-grammar-sayt</a></button>
+   <button class="same"><a class="link"  href="https://t.me/dasturchilar75" target="_blank"></a>telegramga otish</button>
+   <button class="same"><a class="link" href="https://html-css-test-sayti.netlify.app/">HTML VA CSS TEST</a></button>
+</div>
+     </div>
+</body>
+</html>
